@@ -1,6 +1,6 @@
 Master data checklist
 - [x] Supplier
-- [ ] Product
+- [x] Product
 - [x] Product Category
 - [x] UOM
 - [ ] Product UOM
