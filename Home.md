@@ -5,7 +5,7 @@ Master data checklist
 - [x] UOM
 - [x] Product UOM
 - [ ] Product UOM Conversion
-- [ ] Product UOM Price
+- [x] Product UOM Price
 - [ ] User
 - [ ] Role
 - [ ] User Role
