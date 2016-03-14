@@ -3,7 +3,7 @@ Master data checklist
 - [x] Product
 - [x] Product Category
 - [x] UOM
-- [ ] Product UOM
+- [x] Product UOM
 - [ ] Product UOM Conversion
 - [ ] Product UOM Price
 - [ ] User
